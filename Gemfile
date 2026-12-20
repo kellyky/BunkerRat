@@ -4,4 +4,4 @@ source "https://rubygems.org"
 
 ruby file: '.ruby-version'
 
-gem "erb", "~> 6.0"
+gem "erb", "~> 6.1"
